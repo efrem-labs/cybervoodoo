@@ -4,7 +4,9 @@ CyberVoodoo is a small, tactile iPhone game about a hand-stitched cloth doll. Ta
 
 《赛博扎小人》是一款以手缝布偶为主角的 iPhone 小游戏。轻点、滑动，看看它会怎么回应。
 
-[Official site · 官网](https://cybervoodoo.pages.dev/) · App Store [United States · 美国区](https://apps.apple.com/us/app/cybervoodoo/id6833760239) / [Taiwan · 台湾区](https://apps.apple.com/tw/app/cybervoodoo/id6833760239)
+[![Download on the App Store](https://cybervoodoo.pages.dev/assets/app-store-en.svg)](https://apps.apple.com/app/id6833760239)
+
+[App Store 下载 · 中国大陆](https://apps.apple.com/cn/app/id6833760239) · [Official site · 官网](https://cybervoodoo.pages.dev/) · [United States · 美国区](https://apps.apple.com/us/app/cybervoodoo/id6833760239) / [Taiwan · 台湾区](https://apps.apple.com/tw/app/cybervoodoo/id6833760239)
 
 ## STILL · 定
 
