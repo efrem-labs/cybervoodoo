@@ -4,7 +4,7 @@ CyberVoodoo 1.1 is out on iPhone. Give your cloth doll a name, turn it around in
 
 《赛博扎小人》1.1 已上线。给布偶起个名字，拖动旋转、双指拉近。你留下的痕迹会跟着名字存下来。
 
-[![Download on the App Store](https://cybervoodoo.pages.dev/assets/app-store-en.svg)](https://apps.apple.com/app/id6833760239)
+[![Download on the App Store](https://cybervoodoo.efremlee.com/assets/app-store-en.svg)](https://apps.apple.com/app/id6833760239)
 
 [中文官网](https://cybervoodoo.efremlee.com/) · [Official site](https://cybervoodoo.efremlee.com/en/)
 
