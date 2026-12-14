@@ -1,12 +1,12 @@
 # CyberVoodoo · 赛博扎小人
 
-CyberVoodoo is a small, tactile iPhone game about a hand-stitched cloth doll. Tap, swipe, and try different tools to see how it responds.
+CyberVoodoo 1.1 is out on iPhone. Give your cloth doll a name, turn it around in 3D, and leave marks that stay with that name.
 
-《赛博扎小人》是一款以手缝布偶为主角的 iPhone 小游戏。轻点、滑动，看看它会怎么回应。
+《赛博扎小人》1.1 已上线。给布偶起个名字，拖动旋转、双指拉近。你留下的痕迹会跟着名字存下来。
 
-[![Download on the App Store](https://cybervoodoo.pages.dev/assets/app-store-en.svg)](https://apps.apple.com/app/apple-store/id6833760239?pt=129428589&ct=cv_github&mt=8)
+[![Download on the App Store](https://cybervoodoo.pages.dev/assets/app-store-en.svg)](https://apps.apple.com/app/id6833760239)
 
-[App Store 下载 · 中国大陆](https://apps.apple.com/app/apple-store/id6833760239?pt=129428589&ct=cv_github&mt=8) · [Official site · 官网](https://cybervoodoo.pages.dev/) · [United States · 美国区](https://apps.apple.com/app/apple-store/id6833760239?pt=129428589&ct=cv_github&mt=8) / [Taiwan · 台湾区](https://apps.apple.com/app/apple-store/id6833760239?pt=129428589&ct=cv_github&mt=8)
+[中文官网](https://cybervoodoo.efremlee.com/) · [Official site](https://cybervoodoo.efremlee.com/en/)
 
 ## DARNLO · 实体布偶意向投票
 
@@ -18,17 +18,15 @@ Would you want a physical STILL doll? It's in prototyping and not yet on sale. V
 
 ## STILL · 定
 
-A 15-second short film for CyberVoodoo. · 赛博扎小人的 15 秒品牌短片。
+[《定》](https://cybervoodoo.efremlee.com/#film) · [STILL](https://cybervoodoo.efremlee.com/en/#film)
 
-[Watch on the official site · 官网播放](https://cybervoodoo.pages.dev/#still) · [1080p film on GitHub · 横版影片](https://github.com/efrem-labs/cybervoodoo/releases/tag/still-film)
+## Version 1.1 · 3D 玩法与布偶
 
-## Next update · 下一版预告
+Play with STILL in the workshop for free. Altar Pro adds the moonlit altar and four dolls: Ash, Black Heart, Indigo, and Old Patch.
 
-More dolls to choose from in the next update. Here's a first look.
+免费版可以在暖光工坊玩「定」。祭坛 Pro 解锁月光祭坛和四只布偶：灰烬、黑心、靛符、旧补丁。
 
-下一版将带来更多可选玩偶。先看看几个新面孔。
-
-These are design previews for the next update. · 以下为造型预览，当前版本中暂不可选。
+[3D 玩法实录](https://cybervoodoo.efremlee.com/#app) · [3D gameplay](https://cybervoodoo.efremlee.com/en/#app) · [Pro 说明](https://cybervoodoo.efremlee.com/#pro) · [Pro details](https://cybervoodoo.efremlee.com/en/#pro)
 
 | Ash · 灰烬 | Black Heart · 黑心 |
 | --- | --- |
